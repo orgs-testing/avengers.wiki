@@ -1,0 +1,7 @@
+### Pasos
+
+1. xxxx
+2. yyyy
+3. jjjj
+
+Luego: `npm install`
